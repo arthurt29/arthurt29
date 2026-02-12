@@ -25,6 +25,12 @@ Modelagem de Banco de Dados
 
 Estruturas de Dados
 
+## 🚀 Projetos em Destaque
+
+🔮 Zodiac Sign Web Application  
+Aplicação web em PHP que identifica o signo do usuário com base na data de nascimento.  
+👉 https://github.com/arthurt29/zodiac-sign-web-app
+
 🎯 Objetivo
 
 Atuar como Desenvolvedor Júnior ou Estagiário, contribuindo com código limpo, organização e vontade constante de evoluir.
